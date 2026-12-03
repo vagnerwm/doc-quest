@@ -129,7 +129,7 @@ Doc-Quest is a Modern Fullstack SaaS-Platform
 ## 🚀 Run Locally
 1.Clone the doc-quest repository:
 ```sh
-git clone https://github.com/vagnermaltauro/doc-quest
+git clone https://github.com/vagnerwm/doc-quest
 ```
 2.Install the dependencies with one of the package managers listed below:
 ```bash
